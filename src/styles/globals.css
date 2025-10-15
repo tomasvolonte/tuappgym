@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 min-h-screen;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+a {
+  @apply text-blue-300 hover:text-blue-200 transition-colors;
+}
+
+.section-title {
+  @apply text-2xl md:text-3xl font-semibold tracking-tight text-blue-100;
+}
+
+.card {
+  @apply rounded-2xl border border-white/10 bg-slate-900/70 p-6 shadow-lightblue backdrop-blur;
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm font-medium uppercase tracking-wide;
+}
